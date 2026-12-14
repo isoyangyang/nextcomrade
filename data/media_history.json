@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "retention_days": 180,
-  "last_updated": "2026-12-13",
+  "last_updated": "2026-12-14",
   "series": {
     "li_qiang": [
       {
@@ -3183,6 +3183,17 @@
         "daily_xi": {},
         "last_seen": "Unknown",
         "recent_articles": []
+      },
+      {
+        "date": "2026-12-14",
+        "window_start": "2026-12-07",
+        "window_end": "2026-12-14",
+        "mentions": 0,
+        "xi_cooccurrence": 0,
+        "daily_mentions": {},
+        "daily_xi": {},
+        "last_seen": "Unknown",
+        "recent_articles": []
       }
     ],
     "zhao_leji": [
@@ -5761,6 +5772,17 @@
         "daily_xi": {},
         "last_seen": "Unknown",
         "recent_articles": []
+      },
+      {
+        "date": "2026-12-14",
+        "window_start": "2026-12-07",
+        "window_end": "2026-12-14",
+        "mentions": 0,
+        "xi_cooccurrence": 0,
+        "daily_mentions": {},
+        "daily_xi": {},
+        "last_seen": "Unknown",
+        "recent_articles": []
       }
     ],
     "wang_huning": [
@@ -8174,6 +8196,17 @@
         "date": "2026-12-13",
         "window_start": "2026-12-06",
         "window_end": "2026-12-13",
+        "mentions": 0,
+        "xi_cooccurrence": 0,
+        "daily_mentions": {},
+        "daily_xi": {},
+        "last_seen": "Unknown",
+        "recent_articles": []
+      },
+      {
+        "date": "2026-12-14",
+        "window_start": "2026-12-07",
+        "window_end": "2026-12-14",
         "mentions": 0,
         "xi_cooccurrence": 0,
         "daily_mentions": {},
@@ -10732,6 +10765,17 @@
         "date": "2026-12-13",
         "window_start": "2026-12-06",
         "window_end": "2026-12-13",
+        "mentions": 0,
+        "xi_cooccurrence": 0,
+        "daily_mentions": {},
+        "daily_xi": {},
+        "last_seen": "Unknown",
+        "recent_articles": []
+      },
+      {
+        "date": "2026-12-14",
+        "window_start": "2026-12-07",
+        "window_end": "2026-12-14",
         "mentions": 0,
         "xi_cooccurrence": 0,
         "daily_mentions": {},
@@ -13424,6 +13468,17 @@
         "date": "2026-12-13",
         "window_start": "2026-12-06",
         "window_end": "2026-12-13",
+        "mentions": 0,
+        "xi_cooccurrence": 0,
+        "daily_mentions": {},
+        "daily_xi": {},
+        "last_seen": "Unknown",
+        "recent_articles": []
+      },
+      {
+        "date": "2026-12-14",
+        "window_start": "2026-12-07",
+        "window_end": "2026-12-14",
         "mentions": 0,
         "xi_cooccurrence": 0,
         "daily_mentions": {},
@@ -16324,6 +16379,17 @@
         "daily_xi": {},
         "last_seen": "Unknown",
         "recent_articles": []
+      },
+      {
+        "date": "2026-12-14",
+        "window_start": "2026-12-07",
+        "window_end": "2026-12-14",
+        "mentions": 0,
+        "xi_cooccurrence": 0,
+        "daily_mentions": {},
+        "daily_xi": {},
+        "last_seen": "Unknown",
+        "recent_articles": []
       }
     ],
     "han_zheng": [
@@ -18481,6 +18547,17 @@
         "date": "2026-12-13",
         "window_start": "2026-12-06",
         "window_end": "2026-12-13",
+        "mentions": 0,
+        "xi_cooccurrence": 0,
+        "daily_mentions": {},
+        "daily_xi": {},
+        "last_seen": "Unknown",
+        "recent_articles": []
+      },
+      {
+        "date": "2026-12-14",
+        "window_start": "2026-12-07",
+        "window_end": "2026-12-14",
         "mentions": 0,
         "xi_cooccurrence": 0,
         "daily_mentions": {},
@@ -20734,6 +20811,17 @@
         "daily_xi": {},
         "last_seen": "Unknown",
         "recent_articles": []
+      },
+      {
+        "date": "2026-12-14",
+        "window_start": "2026-12-07",
+        "window_end": "2026-12-14",
+        "mentions": 0,
+        "xi_cooccurrence": 0,
+        "daily_mentions": {},
+        "daily_xi": {},
+        "last_seen": "Unknown",
+        "recent_articles": []
       }
     ],
     "zhang_youxia": [
@@ -22705,6 +22793,17 @@
         "daily_xi": {},
         "last_seen": "Unknown",
         "recent_articles": []
+      },
+      {
+        "date": "2026-12-14",
+        "window_start": "2026-12-07",
+        "window_end": "2026-12-14",
+        "mentions": 0,
+        "xi_cooccurrence": 0,
+        "daily_mentions": {},
+        "daily_xi": {},
+        "last_seen": "Unknown",
+        "recent_articles": []
       }
     ],
     "he_weidong": [
@@ -24670,6 +24769,17 @@
         "date": "2026-12-13",
         "window_start": "2026-12-06",
         "window_end": "2026-12-13",
+        "mentions": 0,
+        "xi_cooccurrence": 0,
+        "daily_mentions": {},
+        "daily_xi": {},
+        "last_seen": "Unknown",
+        "recent_articles": []
+      },
+      {
+        "date": "2026-12-14",
+        "window_start": "2026-12-07",
+        "window_end": "2026-12-14",
         "mentions": 0,
         "xi_cooccurrence": 0,
         "daily_mentions": {},
@@ -26846,6 +26956,17 @@
         "daily_xi": {},
         "last_seen": "Unknown",
         "recent_articles": []
+      },
+      {
+        "date": "2026-12-14",
+        "window_start": "2026-12-07",
+        "window_end": "2026-12-14",
+        "mentions": 0,
+        "xi_cooccurrence": 0,
+        "daily_mentions": {},
+        "daily_xi": {},
+        "last_seen": "Unknown",
+        "recent_articles": []
       }
     ],
     "ma_xingrui": [
@@ -28817,6 +28938,17 @@
         "daily_xi": {},
         "last_seen": "Unknown",
         "recent_articles": []
+      },
+      {
+        "date": "2026-12-14",
+        "window_start": "2026-12-07",
+        "window_end": "2026-12-14",
+        "mentions": 0,
+        "xi_cooccurrence": 0,
+        "daily_mentions": {},
+        "daily_xi": {},
+        "last_seen": "Unknown",
+        "recent_articles": []
       }
     ],
     "yuan_jiajun": [
@@ -30782,6 +30914,17 @@
         "date": "2026-12-13",
         "window_start": "2026-12-06",
         "window_end": "2026-12-13",
+        "mentions": 0,
+        "xi_cooccurrence": 0,
+        "daily_mentions": {},
+        "daily_xi": {},
+        "last_seen": "Unknown",
+        "recent_articles": []
+      },
+      {
+        "date": "2026-12-14",
+        "window_start": "2026-12-07",
+        "window_end": "2026-12-14",
         "mentions": 0,
         "xi_cooccurrence": 0,
         "daily_mentions": {},
@@ -34158,6 +34301,17 @@
         "daily_xi": {},
         "last_seen": "Unknown",
         "recent_articles": []
+      },
+      {
+        "date": "2026-12-14",
+        "window_start": "2026-12-07",
+        "window_end": "2026-12-14",
+        "mentions": 0,
+        "xi_cooccurrence": 0,
+        "daily_mentions": {},
+        "daily_xi": {},
+        "last_seen": "Unknown",
+        "recent_articles": []
       }
     ],
     "chen_miner": [
@@ -36129,6 +36283,17 @@
         "daily_xi": {},
         "last_seen": "Unknown",
         "recent_articles": []
+      },
+      {
+        "date": "2026-12-14",
+        "window_start": "2026-12-07",
+        "window_end": "2026-12-14",
+        "mentions": 0,
+        "xi_cooccurrence": 0,
+        "daily_mentions": {},
+        "daily_xi": {},
+        "last_seen": "Unknown",
+        "recent_articles": []
       }
     ],
     "hu_chunhua": [
@@ -38094,6 +38259,17 @@
         "date": "2026-12-13",
         "window_start": "2026-12-06",
         "window_end": "2026-12-13",
+        "mentions": 0,
+        "xi_cooccurrence": 0,
+        "daily_mentions": {},
+        "daily_xi": {},
+        "last_seen": "Unknown",
+        "recent_articles": []
+      },
+      {
+        "date": "2026-12-14",
+        "window_start": "2026-12-07",
+        "window_end": "2026-12-14",
         "mentions": 0,
         "xi_cooccurrence": 0,
         "daily_mentions": {},
@@ -40198,6 +40374,17 @@
         "daily_xi": {},
         "last_seen": "Unknown",
         "recent_articles": []
+      },
+      {
+        "date": "2026-12-14",
+        "window_start": "2026-12-07",
+        "window_end": "2026-12-14",
+        "mentions": 0,
+        "xi_cooccurrence": 0,
+        "daily_mentions": {},
+        "daily_xi": {},
+        "last_seen": "Unknown",
+        "recent_articles": []
       }
     ],
     "qin_gang": [
@@ -42163,6 +42350,17 @@
         "date": "2026-12-13",
         "window_start": "2026-12-06",
         "window_end": "2026-12-13",
+        "mentions": 0,
+        "xi_cooccurrence": 0,
+        "daily_mentions": {},
+        "daily_xi": {},
+        "last_seen": "Unknown",
+        "recent_articles": []
+      },
+      {
+        "date": "2026-12-14",
+        "window_start": "2026-12-07",
+        "window_end": "2026-12-14",
         "mentions": 0,
         "xi_cooccurrence": 0,
         "daily_mentions": {},
@@ -44170,6 +44368,17 @@
         "daily_xi": {},
         "last_seen": "Unknown",
         "recent_articles": []
+      },
+      {
+        "date": "2026-12-14",
+        "window_start": "2026-12-07",
+        "window_end": "2026-12-14",
+        "mentions": 0,
+        "xi_cooccurrence": 0,
+        "daily_mentions": {},
+        "daily_xi": {},
+        "last_seen": "Unknown",
+        "recent_articles": []
       }
     ],
     "cao_chunting": [
@@ -46141,6 +46350,17 @@
         "daily_xi": {},
         "last_seen": "Unknown",
         "recent_articles": []
+      },
+      {
+        "date": "2026-12-14",
+        "window_start": "2026-12-07",
+        "window_end": "2026-12-14",
+        "mentions": 0,
+        "xi_cooccurrence": 0,
+        "daily_mentions": {},
+        "daily_xi": {},
+        "last_seen": "Unknown",
+        "recent_articles": []
       }
     ],
     "chen_guangguo": [
@@ -48106,6 +48326,17 @@
         "date": "2026-12-13",
         "window_start": "2026-12-06",
         "window_end": "2026-12-13",
+        "mentions": 0,
+        "xi_cooccurrence": 0,
+        "daily_mentions": {},
+        "daily_xi": {},
+        "last_seen": "Unknown",
+        "recent_articles": []
+      },
+      {
+        "date": "2026-12-14",
+        "window_start": "2026-12-07",
+        "window_end": "2026-12-14",
         "mentions": 0,
         "xi_cooccurrence": 0,
         "daily_mentions": {},
@@ -50107,6 +50338,17 @@
         "date": "2026-12-13",
         "window_start": "2026-12-06",
         "window_end": "2026-12-13",
+        "mentions": 0,
+        "xi_cooccurrence": 0,
+        "daily_mentions": {},
+        "daily_xi": {},
+        "last_seen": "Unknown",
+        "recent_articles": []
+      },
+      {
+        "date": "2026-12-14",
+        "window_start": "2026-12-07",
+        "window_end": "2026-12-14",
         "mentions": 0,
         "xi_cooccurrence": 0,
         "daily_mentions": {},
@@ -52327,6 +52569,17 @@
         "daily_xi": {},
         "last_seen": "Unknown",
         "recent_articles": []
+      },
+      {
+        "date": "2026-12-14",
+        "window_start": "2026-12-07",
+        "window_end": "2026-12-14",
+        "mentions": 0,
+        "xi_cooccurrence": 0,
+        "daily_mentions": {},
+        "daily_xi": {},
+        "last_seen": "Unknown",
+        "recent_articles": []
       }
     ],
     "fan_changlong": [
@@ -54292,6 +54545,17 @@
         "date": "2026-12-13",
         "window_start": "2026-12-06",
         "window_end": "2026-12-13",
+        "mentions": 0,
+        "xi_cooccurrence": 0,
+        "daily_mentions": {},
+        "daily_xi": {},
+        "last_seen": "Unknown",
+        "recent_articles": []
+      },
+      {
+        "date": "2026-12-14",
+        "window_start": "2026-12-07",
+        "window_end": "2026-12-14",
         "mentions": 0,
         "xi_cooccurrence": 0,
         "daily_mentions": {},
@@ -56269,6 +56533,17 @@
         "daily_xi": {},
         "last_seen": "Unknown",
         "recent_articles": []
+      },
+      {
+        "date": "2026-12-14",
+        "window_start": "2026-12-07",
+        "window_end": "2026-12-14",
+        "mentions": 0,
+        "xi_cooccurrence": 0,
+        "daily_mentions": {},
+        "daily_xi": {},
+        "last_seen": "Unknown",
+        "recent_articles": []
       }
     ],
     "gao_jin": [
@@ -58234,6 +58509,17 @@
         "date": "2026-12-13",
         "window_start": "2026-12-06",
         "window_end": "2026-12-13",
+        "mentions": 0,
+        "xi_cooccurrence": 0,
+        "daily_mentions": {},
+        "daily_xi": {},
+        "last_seen": "Unknown",
+        "recent_articles": []
+      },
+      {
+        "date": "2026-12-14",
+        "window_start": "2026-12-07",
+        "window_end": "2026-12-14",
         "mentions": 0,
         "xi_cooccurrence": 0,
         "daily_mentions": {},
@@ -60211,6 +60497,17 @@
         "daily_xi": {},
         "last_seen": "Unknown",
         "recent_articles": []
+      },
+      {
+        "date": "2026-12-14",
+        "window_start": "2026-12-07",
+        "window_end": "2026-12-14",
+        "mentions": 0,
+        "xi_cooccurrence": 0,
+        "daily_mentions": {},
+        "daily_xi": {},
+        "last_seen": "Unknown",
+        "recent_articles": []
       }
     ],
     "hu_heping": [
@@ -62182,6 +62479,17 @@
         "daily_xi": {},
         "last_seen": "Unknown",
         "recent_articles": []
+      },
+      {
+        "date": "2026-12-14",
+        "window_start": "2026-12-07",
+        "window_end": "2026-12-14",
+        "mentions": 0,
+        "xi_cooccurrence": 0,
+        "daily_mentions": {},
+        "daily_xi": {},
+        "last_seen": "Unknown",
+        "recent_articles": []
       }
     ],
     "jin_zhuanglong": [
@@ -64147,6 +64455,17 @@
         "date": "2026-12-13",
         "window_start": "2026-12-06",
         "window_end": "2026-12-13",
+        "mentions": 0,
+        "xi_cooccurrence": 0,
+        "daily_mentions": {},
+        "daily_xi": {},
+        "last_seen": "Unknown",
+        "recent_articles": []
+      },
+      {
+        "date": "2026-12-14",
+        "window_start": "2026-12-07",
+        "window_end": "2026-12-14",
         "mentions": 0,
         "xi_cooccurrence": 0,
         "daily_mentions": {},
@@ -66205,6 +66524,17 @@
         "daily_xi": {},
         "last_seen": "Unknown",
         "recent_articles": []
+      },
+      {
+        "date": "2026-12-14",
+        "window_start": "2026-12-07",
+        "window_end": "2026-12-14",
+        "mentions": 0,
+        "xi_cooccurrence": 0,
+        "daily_mentions": {},
+        "daily_xi": {},
+        "last_seen": "Unknown",
+        "recent_articles": []
       }
     ],
     "li_yunze": [
@@ -68170,6 +68500,17 @@
         "date": "2026-12-13",
         "window_start": "2026-12-06",
         "window_end": "2026-12-13",
+        "mentions": 0,
+        "xi_cooccurrence": 0,
+        "daily_mentions": {},
+        "daily_xi": {},
+        "last_seen": "Unknown",
+        "recent_articles": []
+      },
+      {
+        "date": "2026-12-14",
+        "window_start": "2026-12-07",
+        "window_end": "2026-12-14",
         "mentions": 0,
         "xi_cooccurrence": 0,
         "daily_mentions": {},
@@ -70278,6 +70619,17 @@
         "daily_xi": {},
         "last_seen": "Unknown",
         "recent_articles": []
+      },
+      {
+        "date": "2026-12-14",
+        "window_start": "2026-12-07",
+        "window_end": "2026-12-14",
+        "mentions": 0,
+        "xi_cooccurrence": 0,
+        "daily_mentions": {},
+        "daily_xi": {},
+        "last_seen": "Unknown",
+        "recent_articles": []
       }
     ],
     "liu_zhenli": [
@@ -72243,6 +72595,17 @@
         "date": "2026-12-13",
         "window_start": "2026-12-06",
         "window_end": "2026-12-13",
+        "mentions": 0,
+        "xi_cooccurrence": 0,
+        "daily_mentions": {},
+        "daily_xi": {},
+        "last_seen": "Unknown",
+        "recent_articles": []
+      },
+      {
+        "date": "2026-12-14",
+        "window_start": "2026-12-07",
+        "window_end": "2026-12-14",
         "mentions": 0,
         "xi_cooccurrence": 0,
         "daily_mentions": {},
@@ -74220,6 +74583,17 @@
         "daily_xi": {},
         "last_seen": "Unknown",
         "recent_articles": []
+      },
+      {
+        "date": "2026-12-14",
+        "window_start": "2026-12-07",
+        "window_end": "2026-12-14",
+        "mentions": 0,
+        "xi_cooccurrence": 0,
+        "daily_mentions": {},
+        "daily_xi": {},
+        "last_seen": "Unknown",
+        "recent_articles": []
       }
     ],
     "ma_wenrui": [
@@ -76185,6 +76559,17 @@
         "date": "2026-12-13",
         "window_start": "2026-12-06",
         "window_end": "2026-12-13",
+        "mentions": 0,
+        "xi_cooccurrence": 0,
+        "daily_mentions": {},
+        "daily_xi": {},
+        "last_seen": "Unknown",
+        "recent_articles": []
+      },
+      {
+        "date": "2026-12-14",
+        "window_start": "2026-12-07",
+        "window_end": "2026-12-14",
         "mentions": 0,
         "xi_cooccurrence": 0,
         "daily_mentions": {},
@@ -78162,6 +78547,17 @@
         "daily_xi": {},
         "last_seen": "Unknown",
         "recent_articles": []
+      },
+      {
+        "date": "2026-12-14",
+        "window_start": "2026-12-07",
+        "window_end": "2026-12-14",
+        "mentions": 0,
+        "xi_cooccurrence": 0,
+        "daily_mentions": {},
+        "daily_xi": {},
+        "last_seen": "Unknown",
+        "recent_articles": []
       }
     ],
     "ning_jizhe": [
@@ -80127,6 +80523,17 @@
         "date": "2026-12-13",
         "window_start": "2026-12-06",
         "window_end": "2026-12-13",
+        "mentions": 0,
+        "xi_cooccurrence": 0,
+        "daily_mentions": {},
+        "daily_xi": {},
+        "last_seen": "Unknown",
+        "recent_articles": []
+      },
+      {
+        "date": "2026-12-14",
+        "window_start": "2026-12-07",
+        "window_end": "2026-12-14",
         "mentions": 0,
         "xi_cooccurrence": 0,
         "daily_mentions": {},
@@ -82104,6 +82511,17 @@
         "daily_xi": {},
         "last_seen": "Unknown",
         "recent_articles": []
+      },
+      {
+        "date": "2026-12-14",
+        "window_start": "2026-12-07",
+        "window_end": "2026-12-14",
+        "mentions": 0,
+        "xi_cooccurrence": 0,
+        "daily_mentions": {},
+        "daily_xi": {},
+        "last_seen": "Unknown",
+        "recent_articles": []
       }
     ],
     "shi_taifeng": [
@@ -84069,6 +84487,17 @@
         "date": "2026-12-13",
         "window_start": "2026-12-06",
         "window_end": "2026-12-13",
+        "mentions": 0,
+        "xi_cooccurrence": 0,
+        "daily_mentions": {},
+        "daily_xi": {},
+        "last_seen": "Unknown",
+        "recent_articles": []
+      },
+      {
+        "date": "2026-12-14",
+        "window_start": "2026-12-07",
+        "window_end": "2026-12-14",
         "mentions": 0,
         "xi_cooccurrence": 0,
         "daily_mentions": {},
@@ -86046,6 +86475,17 @@
         "daily_xi": {},
         "last_seen": "Unknown",
         "recent_articles": []
+      },
+      {
+        "date": "2026-12-14",
+        "window_start": "2026-12-07",
+        "window_end": "2026-12-14",
+        "mentions": 0,
+        "xi_cooccurrence": 0,
+        "daily_mentions": {},
+        "daily_xi": {},
+        "last_seen": "Unknown",
+        "recent_articles": []
       }
     ],
     "tang_yijun": [
@@ -88011,6 +88451,17 @@
         "date": "2026-12-13",
         "window_start": "2026-12-06",
         "window_end": "2026-12-13",
+        "mentions": 0,
+        "xi_cooccurrence": 0,
+        "daily_mentions": {},
+        "daily_xi": {},
+        "last_seen": "Unknown",
+        "recent_articles": []
+      },
+      {
+        "date": "2026-12-14",
+        "window_start": "2026-12-07",
+        "window_end": "2026-12-14",
         "mentions": 0,
         "xi_cooccurrence": 0,
         "daily_mentions": {},
@@ -90060,6 +90511,17 @@
         "daily_xi": {},
         "last_seen": "Unknown",
         "recent_articles": []
+      },
+      {
+        "date": "2026-12-14",
+        "window_start": "2026-12-07",
+        "window_end": "2026-12-14",
+        "mentions": 0,
+        "xi_cooccurrence": 0,
+        "daily_mentions": {},
+        "daily_xi": {},
+        "last_seen": "Unknown",
+        "recent_articles": []
       }
     ],
     "wei_fenghe": [
@@ -92025,6 +92487,17 @@
         "date": "2026-12-13",
         "window_start": "2026-12-06",
         "window_end": "2026-12-13",
+        "mentions": 0,
+        "xi_cooccurrence": 0,
+        "daily_mentions": {},
+        "daily_xi": {},
+        "last_seen": "Unknown",
+        "recent_articles": []
+      },
+      {
+        "date": "2026-12-14",
+        "window_start": "2026-12-07",
+        "window_end": "2026-12-14",
         "mentions": 0,
         "xi_cooccurrence": 0,
         "daily_mentions": {},
@@ -94002,6 +94475,17 @@
         "daily_xi": {},
         "last_seen": "Unknown",
         "recent_articles": []
+      },
+      {
+        "date": "2026-12-14",
+        "window_start": "2026-12-07",
+        "window_end": "2026-12-14",
+        "mentions": 0,
+        "xi_cooccurrence": 0,
+        "daily_mentions": {},
+        "daily_xi": {},
+        "last_seen": "Unknown",
+        "recent_articles": []
       }
     ],
     "xu_qiliang": [
@@ -95973,6 +96457,17 @@
         "daily_xi": {},
         "last_seen": "Unknown",
         "recent_articles": []
+      },
+      {
+        "date": "2026-12-14",
+        "window_start": "2026-12-07",
+        "window_end": "2026-12-14",
+        "mentions": 0,
+        "xi_cooccurrence": 0,
+        "daily_mentions": {},
+        "daily_xi": {},
+        "last_seen": "Unknown",
+        "recent_articles": []
       }
     ],
     "yang_xiaodu": [
@@ -97938,6 +98433,17 @@
         "date": "2026-12-13",
         "window_start": "2026-12-06",
         "window_end": "2026-12-13",
+        "mentions": 0,
+        "xi_cooccurrence": 0,
+        "daily_mentions": {},
+        "daily_xi": {},
+        "last_seen": "Unknown",
+        "recent_articles": []
+      },
+      {
+        "date": "2026-12-14",
+        "window_start": "2026-12-07",
+        "window_end": "2026-12-14",
         "mentions": 0,
         "xi_cooccurrence": 0,
         "daily_mentions": {},
@@ -99994,6 +100500,17 @@
         "daily_xi": {},
         "last_seen": "Unknown",
         "recent_articles": []
+      },
+      {
+        "date": "2026-12-14",
+        "window_start": "2026-12-07",
+        "window_end": "2026-12-14",
+        "mentions": 0,
+        "xi_cooccurrence": 0,
+        "daily_mentions": {},
+        "daily_xi": {},
+        "last_seen": "Unknown",
+        "recent_articles": []
       }
     ],
     "zhao_kezhi": [
@@ -101965,6 +102482,17 @@
         "daily_xi": {},
         "last_seen": "Unknown",
         "recent_articles": []
+      },
+      {
+        "date": "2026-12-14",
+        "window_start": "2026-12-07",
+        "window_end": "2026-12-14",
+        "mentions": 0,
+        "xi_cooccurrence": 0,
+        "daily_mentions": {},
+        "daily_xi": {},
+        "last_seen": "Unknown",
+        "recent_articles": []
       }
     ],
     "zhou_qiang": [
@@ -103930,6 +104458,17 @@
         "date": "2026-12-13",
         "window_start": "2026-12-06",
         "window_end": "2026-12-13",
+        "mentions": 0,
+        "xi_cooccurrence": 0,
+        "daily_mentions": {},
+        "daily_xi": {},
+        "last_seen": "Unknown",
+        "recent_articles": []
+      },
+      {
+        "date": "2026-12-14",
+        "window_start": "2026-12-07",
+        "window_end": "2026-12-14",
         "mentions": 0,
         "xi_cooccurrence": 0,
         "daily_mentions": {},
